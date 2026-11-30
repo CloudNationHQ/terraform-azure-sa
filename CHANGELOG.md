@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.2.0](https://github.com/CloudNationHQ/terraform-azure-sa/compare/v5.1.0...v5.2.0) (2026-11-30)
+
+
+### Features
+
+* add ip_version_type to private endpoints ([#223](https://github.com/CloudNationHQ/terraform-azure-sa/issues/223)) ([e1026c4](https://github.com/CloudNationHQ/terraform-azure-sa/commit/e1026c4cd27f16dc8cee011d57520eb9bebdd301))
+
 ## [5.1.0](https://github.com/CloudNationHQ/terraform-azure-sa/compare/v5.0.0...v5.1.0) (2026-11-11)
 
 
