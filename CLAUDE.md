@@ -1,9 +1,10 @@
-<!-- Managed by wam-claude-sync-cn-bot; edit CloudNationHQ/wam-support/CLAUDE.md instead. -->
+<!-- Managed by wam-claude-sync-cn-bot; edit CloudNationHQ/cn-storm-troopers/standards/wam/CLAUDE.md instead. -->
 
 # WAM CN — Universal Terraform Module Conventions
 
 These conventions apply to every `terraform-azure-*` module in the WAM CN ecosystem.
-This file lives at `~/.claude/CLAUDE.md` and is inherited by all repos.
+The canonical file is maintained in `cn-storm-troopers/standards/wam/CLAUDE.md`.
+Copies are synchronized to WAM repositories for AI review context.
 
 ---
 
