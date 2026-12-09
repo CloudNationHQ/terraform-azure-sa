@@ -28,7 +28,7 @@ variable "storage" {
     dns_endpoint_type                 = optional(string)
     default_to_oauth_authentication   = optional(bool)
     provisioned_billing_model_version = optional(string)
-    smb_oauth_enabled                 = optional(bool)
+    smb_oauth_enabled                 = optional(bool, true)
     tags                              = optional(map(string))
     network_rules = optional(object({
       bypass                     = optional(set(string), ["None"])
