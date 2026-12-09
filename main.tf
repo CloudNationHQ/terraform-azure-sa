@@ -37,9 +37,7 @@ resource "azurerm_storage_account" "this" {
 
   access_tier = contains(["BlockBlobStorage", "FileStorage"], var.storage.account_kind) ? null : var.storage.access_tier
 
-  tags = coalesce(
-    var.storage.tags, var.tags
-  )
+  tags = local.storage_tags
 
   dynamic "network_rules" {
     for_each = var.storage.network_rules != null ? { "this" = var.storage.network_rules } : {}
